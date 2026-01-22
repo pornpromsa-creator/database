@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ลงทะเบียนเรียน</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">KUCSC Systems</div>
+  <div class="user">รหัสนิสิต: 65123456</div>
+</header>
+
+<main class="page">
+  <section class="card">
+    <h2>เลือกสาขา</h2>
+    <select class="select">
+      <option>วิทยาการคอมพิวเตอร์</option>
+      <option>เทคโนโลยีสารสนเทศ</option>
+    </select>
+  </section>
+
+  <section class="card">
+    <h2>รายวิชาที่เปิดสอน</h2>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>รหัสวิชา</th>
+          <th>ชื่อวิชา</th>
+          <th>เวลาเรียน</th>
+          <th>รับ</th>
+          <th>สถานะ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>CS101</td>
+          <td>Introduction to Programming</td>
+          <td>จ. 09:00–12:00</td>
+          <td><span class="badge ok">30</span></td>
+          <td><button class="btn primary">ลงทะเบียน</button></td>
+        </tr>
+        <tr>
+          <td>CS202</td>
+          <td>Database Systems</td>
+          <td>พ. 13:00–16:00</td>
+          <td><span class="badge warn">เต็ม</span></td>
+          <td><button class="btn disabled" disabled>ลงแล้ว</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>วิชาที่ลงทะเบียนแล้ว</h2>
+    <ul class="list">
+      <li></li>
+    </ul>
+  </section>
+</main>
+
+</body>
+</html>
